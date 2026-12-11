@@ -264,7 +264,7 @@ These examples are illustrative only. They are not actual assessments of any pac
 
 | Package | Status | Quality badges | Governance narrative |
 | --- | --- | --- | --- |
-| **admiral** | Stable | Submission-Suitable<br>Actively Maintained<br>Quality Reviewed | Gold standard. Wide adoption, CDISC-aligned, strong maintainer team backed by multiple organizations. Renewals are straightforward. |
+| **pkg.adam** | Stable | Submission-Suitable<br>Actively Maintained<br>Quality Reviewed | Gold standard. Wide adoption, CDISC-aligned, strong maintainer team backed by multiple organizations. Renewals are straightforward. |
 | **pkg.estimands** | Stable | Submission-Caution<br>Actively Maintained<br>Quality Reviewed | Technically excellent but covers a regulatory grey area. Council renewed with a note that users must provide additional submission justification. Caution badge is a user signal, not a quality concern. |
 | **new.biomarker** | Maturing | Actively Maintained<br>Review Pending | Entered via RFC 3 months ago. Fills a genuine gap in biomarker endpoints. Team is responsive. Submission-Suitability not yet assessed. Quality review scheduled this quarter. |
 | **legacy.tfl** | Watch | Submission-Caution<br>Low Maintenance | Original maintainer moved on. Two quarters of low maintenance signals. Council placed on Watch and reached out proactively. No response yet. At Risk vote scheduled for next review if no remediation plan submitted. |
