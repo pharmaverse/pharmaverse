@@ -15,7 +15,7 @@ The pharmaverse Package Governance Working Model sets out how packages enter pha
 
 - **Status:** Initiated in July 2026, approved and announced in November 2026
 - **Version:** 1.2
-- **Review cycle:** Twice a year
+- **Package review cycle:** Twice a year — endorsed packages are reviewed at the semiannual review (see section 6); the governance model itself is reviewed annually (see section 8)
 - **Applies to:** All packages seeking or holding pharmaverse endorsement
 
 Lifecycle tags and quality badges will appear on package pages after the first semiannual review under this model.
