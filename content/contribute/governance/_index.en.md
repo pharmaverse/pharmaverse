@@ -13,7 +13,7 @@ draft: false
 
 The pharmaverse Package Governance Working Model sets out how packages enter pharmaverse, how their endorsement is maintained, and how the council manages packages that no longer meet the standards the community depends on.
 
-- **Status:** Approved by the pharmaverse council in June 2026
+- **Status:** Initiated in July 2026, approved and announced in November 2026
 - **Version:** 1.2
 - **Review cycle:** Twice a year
 - **Applies to:** All packages seeking or holding pharmaverse endorsement
